@@ -1,0 +1,14 @@
+data/
+output/
+weights/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv*/
+.idea/
+*.pyc
+*.pt
+*.safetensors
+.env
+.DS_Store

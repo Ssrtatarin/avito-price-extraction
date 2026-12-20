@@ -1,0 +1,6 @@
+# CatBoost-стадия, только CPU. Python 3.10+.
+catboost==1.2.8
+scikit-learn==1.6.1
+numpy==2.2.6
+pandas==3.0.6
+threadpoolctl==3.8.0

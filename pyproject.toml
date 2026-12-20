@@ -1,0 +1,19 @@
+[project]
+name = "avito-price-extraction"
+version = "1.0.0"
+description = "Извлечение договорной цены из переписки покупателя и продавца на Авито"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint.per-file-ignores]
+# Таблицы регулярных выражений читаются проще одной строкой.
+"price/features.py" = ["E501"]
+"price/parser.py" = ["E501"]

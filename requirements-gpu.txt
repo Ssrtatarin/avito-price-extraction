@@ -1,0 +1,7 @@
+# Обучение нейросетей. Сначала поставьте сборку PyTorch с CUDA.
+-r requirements.txt
+torch>=2.6
+transformers>=4.57
+peft>=0.18
+accelerate>=1.10
+bitsandbytes>=0.45

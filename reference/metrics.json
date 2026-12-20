@@ -1,0 +1,42 @@
+{
+  "selected": "two_stage",
+  "thresholds": {
+    "Goods": 0.45000000000000007,
+    "Transport": 0.4100000000000001,
+    "Realty": 0.49000000000000005,
+    "Services": 0.36000000000000004
+  },
+  "val_macro_f1": 0.9006084769702832,
+  "val_by_vertical": {
+    "Goods": {
+      "F1": 0.9574803149606299,
+      "predicted": 320.0,
+      "expected": 315.0,
+      "exact": 304.0
+    },
+    "Transport": {
+      "F1": 0.950033311125916,
+      "predicted": 756.0,
+      "expected": 745.0,
+      "exact": 713.0
+    },
+    "Realty": {
+      "F1": 0.8903225806451613,
+      "predicted": 153.0,
+      "expected": 157.0,
+      "exact": 138.0
+    },
+    "Services": {
+      "F1": 0.8045977011494253,
+      "predicted": 40.0,
+      "expected": 47.0,
+      "exact": 35.0
+    }
+  },
+  "oof_macro_f1": {
+    "exact": 0.8856399311980714,
+    "two_stage": 0.8860046252573204,
+    "blend": 0.8850687629123433
+  },
+  "val_coverage": 1247
+}
